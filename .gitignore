@@ -1,0 +1,53 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# Sensitive files
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven build output
+target/
+
+# Vagrant generated files
+.vagrant/
+
+# Backup files
+*.backup
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# Sensitive files
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
